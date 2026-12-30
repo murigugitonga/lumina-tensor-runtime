@@ -2,12 +2,12 @@
 
 A production-style, lightweight C++ Tensor library engineered explicitly for AI infrastructure applications. This project implements memory-mapped multidimensional views, zero-copy structural transpositions, and 64-byte hardware cache alignment.
 
-## 🚀 Core Features
+## Core Features
 * **Zero-Copy Architecture**: Perform transposition operations in O(1) time complexity without duplicating data buffers.
 * **Cache Alignment**: Uses `std::aligned_alloc` to clamp memory buffers to 64-byte hardware boundaries for optimal CPU cache utility.
 * **Resource Safety**: Implements Resource Acquisition Is Initialization (RAII) via custom `std::shared_ptr` deleters to prevent memory leaks.
 
-## 📁 Project Setup
+## Project Setup
 To replicate this inside your GitHub Codespace environment, ensure your workspace mirrors the directory tree layout below:
 
 ```text
@@ -21,7 +21,7 @@ To replicate this inside your GitHub Codespace environment, ensure your workspac
     └── main.cpp
 ```
 
-## 🛠️ Compilation and Execution
+## Compilation and Execution
 
 This project utilizes modern optimization flags (`-O3 -march=native`) to force the compiler to leverage the underlying hardware architecture configurations.
 
