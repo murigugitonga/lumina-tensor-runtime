@@ -1,6 +1,6 @@
 # C++ High-Performance Tensor Storage Engine
 
-A production-style, lightweight C++ Tensor library engineered explicitly for AI infrastructure applications. This project implements memory-mapped multidimensional views, zero-copy structural transpositions, and 64-byte hardware cache alignment.
+A production-style, lightweight C++ tensor library engineered explicitly for AI infrastructure applications. This project implements memory-mapped multidimensional views, zero-copy structural transpositions and 64-byte hardware cache alignment.
 
 ## Core Features
 * **Zero-Copy Architecture**: Perform transposition operations in O(1) time complexity without duplicating data buffers.
